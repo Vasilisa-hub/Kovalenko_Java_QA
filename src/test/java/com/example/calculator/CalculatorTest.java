@@ -13,7 +13,6 @@ class CalculatorTest {
         calc = new Calculator();
     }
 
-
     @Test
     @DisplayName("Сложение: 2 + 3 = 5")
     void addPositive() { assertEquals(5.0, calc.add(2, 3)); }
@@ -35,8 +34,6 @@ class CalculatorTest {
     void divideByZeroThrows() {
         assertThrows(ArithmeticException.class, () -> calc.divide(10, 0));
     }
-
-
 
     @Test
     @DisplayName("Сложение отрицательных чисел: -2 + -3 = -5")
