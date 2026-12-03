@@ -13,7 +13,6 @@ class CalculatorTest {
         calc = new Calculator();
     }
 
-    // ===== Базовые (обязательные) тесты =====
 
     @Test
     @DisplayName("Сложение: 2 + 3 = 5")
@@ -37,7 +36,7 @@ class CalculatorTest {
         assertThrows(ArithmeticException.class, () -> calc.divide(10, 0));
     }
 
-    // ===== ДОПОЛНИТЕЛЬНЫЕ ТЕСТЫ (БОНУС) =====
+
 
     @Test
     @DisplayName("Сложение отрицательных чисел: -2 + -3 = -5")
